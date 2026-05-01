@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>618三平台深度对比｜阿里妈妈 vs 京东 vs 抖音</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1020;--panel:#111831;--panel2:#0f1530;--card:#121a36;--text:#eef3ff;--muted:#9eabc9;
+  --line:rgba(255,255,255,.1);--ali:#ff6a00;--jd:#e2231a;--dy:#00d6c9;--gold:#ffd166;--ok:#7ee787;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(180deg,#08101f,#0b1020 20%,#0d1428);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,calc(100vw - 32px));margin:0 auto}
+.hero{padding:56px 0 24px;background:radial-gradient(circle at top right,rgba(255,106,0,.16),transparent 25%),radial-gradient(circle at left top,rgba(0,214,201,.14),transparent 22%),radial-gradient(circle at center,rgba(226,35,26,.14),transparent 28%)}
+.eyebrow{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--gold);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(32px,5vw,60px);line-height:1.06;margin:16px 0 12px;letter-spacing:-.03em}
+.sub{max-width:980px;color:#c4d0ec;font-size:18px}
+.badges,.toc{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.badge,.toc a{padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:14px;color:#d9e3fb}
+.toc{padding:18px 0 4px}
+section{padding:26px 0}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:28px}.dot{width:12px;height:12px;border-radius:50%}
+.grid{display:grid;gap:16px}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 20px 40px rgba(0,0,0,.22)}
+.card h3{margin:0 0 10px;font-size:20px}.muted{color:var(--muted)} ul{margin:10px 0 0 18px;padding:0} li{margin:8px 0}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}.kpi .card{padding:18px}.num{font-size:28px;font-weight:800;margin-bottom:4px}
+.table{overflow:auto;border:1px solid var(--line);border-radius:20px;background:rgba(255,255,255,.02)}
+table{width:100%;border-collapse:collapse;min-width:980px} th,td{padding:14px 16px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left} th{font-size:13px;color:#c8d4f1;background:rgba(255,255,255,.04)} td{font-size:14px;color:#edf2ff}
+tr:last-child td{border-bottom:none}.ali{color:var(--ali)} .jd{color:var(--jd)} .dy{color:var(--dy)}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-right:6px;margin-bottom:6px}
+.t-ali{background:rgba(255,106,0,.14);color:#ffb173}.t-jd{background:rgba(226,35,26,.14);color:#ff8f8a}.t-dy{background:rgba(0,214,201,.14);color:#7cf0e7}
+.quote{padding:14px 16px;border-left:3px solid var(--gold);background:rgba(255,209,102,.06);border-radius:0 14px 14px 0;color:#f3f7ff}
+.footer{padding:28px 0 50px;color:var(--muted);font-size:13px}
+.small{font-size:13px}.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+@media (max-width: 980px){.g3,.g2,.kpi{grid-template-columns:1fr}.wrap{width:min(1240px,calc(100vw - 20px))}h1{font-size:34px}.sub{font-size:16px}}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Deep read from original 618 source PDFs</span>
+    <h1>618三平台深度对比<br>阿里妈妈 × 京东 × 抖音</h1>
+    <div class="sub">不是“谁有流量”这种废话版。这里直接拆 <b>节奏、货盘、价格机制、场域玩法、广告产品、平台激励、准入门槛、适用品类与打法</b>，按原始资料重建可执行对比。</div>
+    <div class="badges">
+      <div class="badge">阿里：AI/WIN/种搜协同/品牌心智经营</div>
+      <div class="badge">京东：搜索强转化/站内外协同/新品与稳赚扶持</div>
+      <div class="badge">抖音：货架+内容双场爆发/价格力强管控/五阶段运营</div>
+    </div>
+    <div class="toc">
+      <a href="#summary">结论</a>
+      <a href="#timeline">节奏</a>
+      <a href="#matrix">完整维度矩阵</a>
+      <a href="#deep">平台深拆</a>
+      <a href="#battle">实战打法</a>
+      <a href="#sources">来源</a>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="summary">
+    <h2 class="section-title"><span class="dot" style="background:var(--gold)"></span>先给结论</h2>
+    <div class="grid g3">
+      <div class="card">
+        <div class="pillrow"><span class="tag t-ali">阿里妈妈</span></div>
+        <h3>核心不是打折，是<strong>心智+搜索承接</strong></h3>
+        <ul>
+          <li>打法重心是 <b>WIN（Widespread / Interact / Navigate）</b>，本质上在做“种草—搜索—成交”的资产经营。</li>
+          <li>更适合：品牌盘子较大、需要长期品牌词增长、愿意做内容种草和全域投放联动的商家。</li>
+          <li>典型强项：达摩盘人群、搜索竞争力、AIGC创意、特秀/ShowMAX/赢搜通/竞争击穿。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="pillrow"><span class="tag t-jd">京东</span></div>
+        <h3>核心不是讲故事，是<strong>确定性成交</strong></h3>
+        <ul>
+          <li>资料里最强信号是：<b>搜索抢位、品牌追击、搜购即映、稳赚计划、新品计划</b>，全是为转化效率服务。</li>
+          <li>更适合：标准品、3C家电、健康、商超、需要高意向流量和明确ROI管理的品牌。</li>
+          <li>典型强项：搜索/推荐位强承接、站内外一体追击、系统给补贴和保ROI的“托底感”。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="pillrow"><span class="tag t-dy">抖音商城</span></div>
+        <h3>核心不是单纯投流，是<strong>货架场×内容场双爆发</strong></h3>
+        <ul>
+          <li>抖音把618拆得最细：<b>5阶段节奏、货盘分层、价格校验、直播/短视频/商城/搜索/广告/售后工具</b> 全都绑上。</li>
+          <li>更适合：有直播、有短视频内容供给、能做现货快发和价格保障的商家。</li>
+          <li>典型强项：消费券+立减直降、流量宝/混资券、商品卡免佣、直播短视频激励、价格力系统化运营。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="kpi">
+      <div class="card"><div class="num">阿里</div><div class="muted">强在品牌心智、AI种搜协同、搜索资产经营</div></div>
+      <div class="card"><div class="num">京东</div><div class="muted">强在高意向搜索、品牌追击、ROI与新品打爆</div></div>
+      <div class="card"><div class="num">抖音</div><div class="muted">强在货架+内容联动、价格力、全链路玩法密度</div></div>
+      <div class="card"><div class="num">一句话</div><div class="muted">阿里做心智，京东做转化，抖音做场域爆发</div></div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2 class="section-title"><span class="dot" style="background:var(--ok)"></span>一、节奏机制对比</h2>
+    <div class="table">
+      <table>
+        <thead><tr><th>平台</th><th>节奏结构</th><th>本质打法</th><th>适合怎么配预算</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><b class="ali">阿里妈妈</b></td>
+            <td>长周期、多波段、循环蓄力。资料把五一、510、520、超级88、618串成连续经营周期。</td>
+            <td>不是只冲618当天，而是通过 <b>多节点种草 + 搜索承接 + 品牌词增长</b>，让每一次触达沉淀成后续转化资产。</td>
+            <td>前置30天做W/I蓄水，中段做种搜协同，临门一脚用搜索词承接与追投。</td>
+          </tr>
+          <tr>
+            <td><b class="jd">京东</b></td>
+            <td>蓄水抢购期 → 开门红 → 各类目专场期 → 高潮期。资料强调 5/6 到 6/23 的连续波段。</td>
+            <td>围绕 <b>高意向搜索流量和站内转化</b> 做层层推进，品牌合约、效果广告、站外种草都服务于最终成交。</td>
+            <td>预算前置抢词抢位，开门红拉满转化，专场期做类目放大，高峰期集中收割。</td>
+          </tr>
+          <tr>
+            <td><b class="dy">抖音商城</b></td>
+            <td>5阶段：5.15-5.20 抢先购520；5.21-5.26 平销1；5.27-6.3 开门红；6.4-6.10 平销2；6.11-6.18 冲刺期。</td>
+            <td>极强的 <b>运营编排型平台</b>：每阶段都有主题、人群、券、货盘、场域玩法和供给要求。</td>
+            <td>按阶段拆动作：520礼赠、开门红冲量、平销养货、冲刺期叠加世界杯/端午/全类目爆发。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="matrix">
+    <h2 class="section-title"><span class="dot" style="background:var(--ali)"></span>二、完整维度矩阵</h2>
+    <div class="table">
+      <table>
+        <thead>
+          <tr>
+            <th>维度</th><th>阿里妈妈</th><th>京东</th><th>抖音商城</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><b>平台核心目标</b></td>
+            <td>品牌心智增长 + 搜索竞争力提升 + 全域资产沉淀</td>
+            <td>高价值用户成交、搜索高意向承接、确定性增长</td>
+            <td>发货GMV优先，货架场+内容场双爆发</td>
+          </tr>
+          <tr>
+            <td><b>核心增长逻辑</b></td>
+            <td>WIN：全域触达(W) → 互动加深(I) → 搜索承接(N)</td>
+            <td>站外种草/品牌曝光 → 站内搜索拦截/品牌追击 → ROI收口</td>
+            <td>券与价格力造势 → 货架场接单 → 内容场放大 → 商家经营提效</td>
+          </tr>
+          <tr>
+            <td><b>最强场域</b></td>
+            <td>搜索、信息流种草、品牌资源位、达摩盘人群</td>
+            <td>京东搜索、首焦/品专/品牌合约、站内推荐与站外RTB</td>
+            <td>商城、猜你喜欢、搜索、直播间、短视频、商品卡</td>
+          </tr>
+          <tr>
+            <td><b>货盘思路</b></td>
+            <td>更偏品牌资产和赛道经营，强调品类机会词、品牌词、AIGC创意适配</td>
+            <td>主推品/潜力品/引流款/新品明确分层，系统直接给“稳赚”“新品稳赚”标识</td>
+            <td>全网尖货 / 爆款品 / 立减直降池三层，要求应报尽报、现货优先、短发货优先</td>
+          </tr>
+          <tr>
+            <td><b>价格机制</b></td>
+            <td>相对没抖音那么硬核，重点是种草和搜索资产效率</td>
+            <td>强调补贴券、抢排名、投产控制，但价格规则不是主叙事</td>
+            <td>最重：活动校验价、预估普惠到手价、价格巡检、议价机制、优价推手</td>
+          </tr>
+          <tr>
+            <td><b>用户运营</b></td>
+            <td>AI Persona、品牌DNA人群、行业LINK人群、决策心智人群</td>
+            <td>DMP标签、高价值人群、礼赠人群、低价偏好人群、行业专属人群</td>
+            <td>重点人群引流触达转化，兼顾礼赠/世界杯/端午/传统618心智人群</td>
+          </tr>
+          <tr>
+            <td><b>搜索能力</b></td>
+            <td>极强，核心在品牌词、品类词、赢搜通、搜索竞争力、种搜协同</td>
+            <td>极强，快车关键词、抢排名、搜索品专、搜购即映/搜后即映、顶部店铺</td>
+            <td>搜索高搜需求品、看后搜养词计划、搜索词推荐、商城搜索头卡</td>
+          </tr>
+          <tr>
+            <td><b>内容能力</b></td>
+            <td>AIGC创意中心、淘积木、数字人、图生视频、种草bigday</td>
+            <td>直播/视频引流广告、达人营销、京知京火小红盟等</td>
+            <td>直播间、短视频、超值天团、行业垂类直播、挂车/引流视频激励</td>
+          </tr>
+          <tr>
+            <td><b>广告产品调性</b></td>
+            <td>品牌导向更强，产品体系服务心智放大与搜索承接</td>
+            <td>效果导向最硬，产品矩阵围绕转化效率和生意提效搭建</td>
+            <td>经营导向最全，广告只是商家玩法的一环，和货盘/券/售后联动</td>
+          </tr>
+          <tr>
+            <td><b>平台激励</b></td>
+            <td>单产品政策、组合政策、WIN权益、稀缺资源、反哺资源</td>
+            <td>领航计划、登月计划、站内外RTB返利、品牌广告返红包、新商保障</td>
+            <td>流量扶持、红包、混资券、免佣、千川红包、运费险补贴、分期免息</td>
+          </tr>
+          <tr>
+            <td><b>适合谁</b></td>
+            <td>大品牌/成熟品牌/重品牌搜索和全域心智资产的盘子</td>
+            <td>3C家电、健康、商超、标准品、强目标ROI团队</td>
+            <td>有内容供给、直播能力、强现货与价格运营能力的商家</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="deep">
+    <h2 class="section-title"><span class="dot" style="background:var(--dy)"></span>三、平台深拆</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3 class="ali">阿里妈妈：在做“全域品牌搜索经营”</h3>
+        <div class="quote">资料最强信号：阿里不是把618当一次促销，而是把它当成品牌搜索资产增长窗口。</div>
+        <ul>
+          <li><b>WIN模型</b>：W触达、I互动、N搜索承接。资料反复强调“提前30天蓄水”，说明阿里把搜索视为最终成交口。</li>
+          <li><b>达摩盘AI能力</b>：人群纠偏、人群破圈、AI管家、AI Persona、品牌DNA人群，说明阿里的强项是“先理解消费者，再投放”。</li>
+          <li><b>品牌产品</b>：特秀、ShowMAX、一搜即现、竞争击穿、赢搜通，本质都是围绕品牌曝光与搜索拦截。</li>
+          <li><b>AIGC创意</b>：图生视频、数字人、AI淘积木、3D动效，创意效率是平台重点扶持方向，不只是附加能力。</li>
+          <li><b>适合打法</b>：品牌词搜索量要做大、赛道词要提前埋、内容种草要和搜索承接一起规划。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="jd">京东：在做“高意向流量压缩成交链路”</h3>
+        <div class="quote">资料最强信号：京东所有产品升级都在围着“更快、更准、更稳地成交”。</div>
+        <ul>
+          <li><b>大促结构</b>：蓄水、开门红、专场、高潮期清晰，预算配置逻辑明确。</li>
+          <li><b>搜索+追击</b>：抢排名、品牌追击、搜购即映、搜后即映、搜索品专，全部是在高意向节点截流。</li>
+          <li><b>新品机制</b>：稳赚计划、新品计划、新品稳赚、100%投产目标保障，平台非常愿意帮你用系统化方式打爆货。</li>
+          <li><b>站内外协同</b>：站外种草后回到站内首焦/加购/搜索承接，闭环感强。</li>
+          <li><b>适合打法</b>：高意向标准品、成熟SKU、能精细调词调人群调ROI的团队；如果你货对，京东是最好做“确定性转化”的地方之一。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="dy">抖音：在做“经营系统化”而不只是直播爆发</h3>
+        <div class="quote">资料最强信号：抖音这份文件最不像广告手册，最像一整套618作战系统。</div>
+        <ul>
+          <li><b>五阶段运营</b>：每阶段都绑定用户侧主题、消费券、重点品类、供给要求。</li>
+          <li><b>价格力控制极重</b>：活动校验价、预估普惠到手价、议价、巡检、清退规则，平台在强控618价格心智。</li>
+          <li><b>货架场不再是配角</b>：流量宝、混资券、商品卡免佣、猜你喜欢、搜索、会场流量都在给货架场加码。</li>
+          <li><b>内容场依然强</b>：超值天团、行业直播、挂车短视频、直播引流视频、AIGC素材激励。</li>
+          <li><b>经营工具闭环</b>：罗盘、飞鸽智能客服、售后挽单、退款分析、视频预审，说明平台希望商家不只是爆单，还要扛住售后。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title"><span class="dot" style="background:var(--jd)"></span>四、细到动作层的实战差异</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>1）如果你卖的是品牌心智型货</h3>
+        <ul>
+          <li><b>优先阿里</b>：因为品牌词、赛道词、种搜协同、品牌新力WIN是一整套完整资产逻辑。</li>
+          <li><b>京东补位</b>：用来吃强转化和高意向搜索，适合做“临门一脚成交”。</li>
+          <li><b>抖音放大</b>：如果你有内容和直播能力，可以让爆款速度更快，但前提是价格力和供给跟得上。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>2）如果你卖的是标准品 / 高转化SKU</h3>
+        <ul>
+          <li><b>优先京东</b>：抢排名、品牌追击、词包、新品计划、稳赚计划最适合高转化收割。</li>
+          <li><b>抖音作为增量</b>：如果你能压价格、做现货、开商品卡，会有爆量机会。</li>
+          <li><b>阿里看品牌体量</b>：如果只是低价卷货，阿里不一定是最优先场。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>3）如果你靠直播和内容吃饭</h3>
+        <ul>
+          <li><b>优先抖音</b>：直播、短视频、货架联动最完整。</li>
+          <li><b>京东看内容广告/达人营销</b>：适合把内容当成引流补充而不是主阵地。</li>
+          <li><b>阿里更偏种草内容</b>：内容不是目的，是给搜索和品牌资产铺路。</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>4）如果你预算有限，只能重押一个平台</h3>
+        <ul>
+          <li><b>重ROI → 京东</b></li>
+          <li><b>重内容爆发 → 抖音</b></li>
+          <li><b>重品牌长期资产 → 阿里</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="battle">
+    <h2 class="section-title"><span class="dot" style="background:var(--gold)"></span>五、建议Gary看这版时重点盯的三个问题</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>你这波是要什么？</h3>
+        <ul>
+          <li>要品牌词增长 → 阿里优先</li>
+          <li>要成交确定性 → 京东优先</li>
+          <li>要爆款放大和内容爆发 → 抖音优先</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>你的货适配谁？</h3>
+        <ul>
+          <li>标准品/高意向 → 京东</li>
+          <li>礼赠/趋势/内容可表达 → 抖音</li>
+          <li>品牌化/心智化/需要赛道定位 → 阿里</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>团队能力在哪？</h3>
+        <ul>
+          <li>强投放和ROI调控 → 京东</li>
+          <li>强直播短视频运营 → 抖音</li>
+          <li>强品牌策略和种搜联动 → 阿里</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="sources">
+    <h2 class="section-title"><span class="dot" style="background:#9bb0ff"></span>六、原始资料来源</h2>
+    <div class="card small">
+      <ul>
+        <li><b>阿里</b>：《阿里妈妈618营销一站式指南》</li>
+        <li><b>京东</b>：《京东-2026年618大促营销指南》</li>
+        <li><b>抖音</b>：《2026年抖音商城618好物节一站式报名指南》</li>
+      </ul>
+      <p class="muted">本页按原始资料重建对比结构，重点提炼：节奏、产品、场域、货盘、价格机制、激励、准入和适配打法。不是营销文案版，是作战版。</p>
+    </div>
+  </section>
+
+  <div class="footer">Made for Gary · 618三平台深度对比版 · v2</div>
+</main>
+</body>
+</html>
